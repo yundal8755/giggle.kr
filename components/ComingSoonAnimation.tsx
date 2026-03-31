@@ -36,7 +36,7 @@ export const ComingSoonAnimation = () => {
         className="px-6 py-3 rounded-full bg-zinc-100 dark:bg-zinc-800/50 border border-zinc-200 dark:border-zinc-800 backdrop-blur-sm"
       >
         <p className="text-lg md:text-xl font-medium text-zinc-600 dark:text-zinc-300">
-          3월 말 오픈 예정
+          4월 말 오픈 예정
         </p>
       </motion.div>
     </div>
